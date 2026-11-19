@@ -63,8 +63,10 @@ Payment address on gno.land: `g1cr24h5ljhm740vkejtetmlepcxyu4kyl9l5wdd` (Arobi T
 
 ## Contributions or related work for gno.land (if applicable)
 
-None upstream yet; this would be our first. We have written both realms and tested them with gno v1.7.0 on a local
-network.
+- We have written both realms and tested them with `gno` v1.7.0 on a local network.
+- Upstream contributions to [gnosh-ai/gnosh](https://github.com/gnosh-ai/gnosh) (GnoVM-backed terminal coding agent):
+  - [gnosh-ai/gnosh#10](https://github.com/gnosh-ai/gnosh/pull/10): `ui: strip internal gnosh instructions when viewing ! command output` (fixes [#3](https://github.com/gnosh-ai/gnosh/issues/3))
+  - [gnosh-ai/gnosh#11](https://github.com/gnosh-ai/gnosh/pull/11): `ui, shelltool: handle overstrikes, progress returns, and SGR colours in command output` (fixes [#5](https://github.com/gnosh-ai/gnosh/issues/5))
 
 ## Why are you and your team well-suited for this project?
 
@@ -81,6 +83,12 @@ not have to trust us, is the centre of what we do.
 
 ## Referrals or examples of past work
 
-- https://aura-genesis.org: Arobi's products and research pages.
-- The founder's essays on governing autonomous systems and on memory for AI assistants, linked from the Research page.
+- [https://aura-genesis.org](https://aura-genesis.org): Arobi's products and public documentation.
+- Public architecture, assurance, and research documentation (non-proprietary):
+  - [Governing Autonomous Intelligence for Universal Prosperity](https://aura-genesis.org/research/governing-autonomous-intelligence)
+  - [The Arobi Familiar Memory Plane](https://aura-genesis.org/research/familiar-memory-plane)
+  - [Memory and Evidence for Accountable Agents](https://aura-genesis.org/research/memory-and-evidence)
+  - [Q / Ullumii System Card](https://aura-genesis.org/research/q-ullumii-system-card)
+  - [Immaculate MCP & Verification Benchmarks](https://aura-genesis.org/benchmarks/immaculate)
+  - [Arobi Whisper Private Messenger](https://aura-genesis.org/whisper) and [Hue Linux Desktop](https://aura-genesis.org/hue)
 - Further references on request.
