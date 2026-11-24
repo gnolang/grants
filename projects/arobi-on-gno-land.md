@@ -59,7 +59,7 @@ milestone, with the realm addresses and on-chain counts.
 Requested amount: **USD 50,000**, in four payments of USD 12,500, one at the end of each milestone. Payment in GNOT to
 the address below, at the rate of the payment date, is welcome, or in another form the program prefers.
 
-Payment address on gno.land: `g1cr24h5ljhm740vkejtetmlepcxyu4kyl9l5wdd` (Arobi Technology Alliance, Inc.)
+Payment address on gno.land: `g1py6s9sstu2vdas3el9m8njvppnkcfp5vx9vpgr` (Arobi Technology Alliance, Inc.)
 
 ## Contributions or related work for gno.land (if applicable)
 
